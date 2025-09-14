@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 4. Çeyrek Sigorta Ligi | Canlı Skor & İstatistikler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">2025 4. ÇEYREK <span>SİGORTA LİGİ</span></div>
+    </header>
+    <main class="container">
+        <div class="main-content">
+            <section class="fikstur-section">
+                <div class="hafta-navigasyon">
+                    <button id="onceki-hafta-btn" title="Önceki Hafta">&lt;</button>
+                    <h2 id="hafta-baslik">HAFTA 1</h2>
+                    <button id="sonraki-hafta-btn" title="Sonraki Hafta">&gt;</button>
+                </div>
+                <div id="fikstur-container" class="fikstur-grid">
+                    <p class="loading-message">Veriler yükleniyor...</p>
+                </div>
+            </section>
+        </div>
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3 class="widget-title">PUAN DURUMU</h3>
+                <div class="table-wrapper">
+                    <table id="puan-tablosu">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Takım</th>
+                                <th>P</th>
+                                <th>O</th>
+                                <th>G</th>
+                                <th>M</th>
+                                <th>AV</th>
+                            </tr>
+                        </thead>
+                        <tbody id="puan-tablosu-govde"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="sidebar-widget-special" id="haftanin-ozeti-widget">
+                <h3 class="widget-title">🏆 HAFTANIN EN'LERİ</h3>
+                <div id="haftanin-ozeti-icerik"></div>
+            </div>
+            <div class="sidebar-widget-special">
+                <h3 class="widget-title">🔥 GOL KRALLIĞI</h3>
+                <div class="table-wrapper">
+                    <table id="gol-kralligi-tablosu">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Takım</th>
+                                <th>Başlık Sayısı</th>
+                            </tr>
+                        </thead>
+                        <tbody id="gol-kralligi-govde"></tbody>
+                    </table>
+                </div>
+            </div>
+        </aside>
+    </main>
+    <div id="team-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-team-name">Takım Adı</h2>
+                <button id="modal-close-btn" class="modal-close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="team-stats-overview">
+                    <canvas id="modal-chart"></canvas>
+                    <div id="modal-team-stats" class="team-stats-grid"></div>
+                </div>
+                <div id="modal-kategori-performansi">
+                    <h3 class="performance-title">Kategori Performansı</h3>
+                    <div class="table-wrapper">
+                        <table id="kategori-performans-tablosu">
+                            <thead>
+                                <tr>
+                                    <th>Kategori</th>
+                                    <th>Kazanılan Başlık Sayısı</th>
+                                </tr>
+                            </thead>
+                            <tbody id="kategori-performans-govde"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <h3 class="performance-title">Maç Geçmişi</h3>
+                <div id="modal-match-history" class="match-history"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
